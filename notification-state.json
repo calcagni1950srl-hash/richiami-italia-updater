@@ -82,6 +82,7 @@
     "mais-pop-corn-2",
     "mais-pop-corn-3",
     "mostarda-mostarda-di-fichi-mostarda-di-fichi-goccia-doro-mostarda",
+    "noodles-soba-biologici",
     "pancetta-affumicata-sottovuoto",
     "pancetta-affumicata-sottovuoto-0",
     "passata-di-pomodoro",
@@ -172,11 +173,10 @@
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-11-28T09:22:46.177Z",
-  "lastNotificationAt": "2026-11-27T18:13:20.952986+00:00",
+  "lastCheckedAt": "2026-11-28T16:55:31.864Z",
+  "lastNotificationAt": "2026-11-28T16:55:33.450806+00:00",
   "lastNotificationIds": [
-    "pesto-di-pistacchio",
-    "torta-sole"
+    "noodles-soba-biologici"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/2437640053710831261"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/2297134490867937965"
 }
