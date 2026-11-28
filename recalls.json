@@ -1,12 +1,31 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-27T18:12:56.031040Z",
+  "generatedAt": "2026-11-28T16:54:49.430426Z",
   "source": "Ministero della Salute",
   "feed": "RSS_avvisi_richiami_osa.xml",
   "totale": 20,
   "pass": 10,
   "daVerificare": 10,
   "recalls": [
+    {
+      "id": "noodles-soba-biologici",
+      "marca": "HAKUBAKU SOBA - (BIO) 8X270 G",
+      "prodotto": "Noodles soba biologici",
+      "lotto": "12.6A",
+      "tmc": "01-06-2028",
+      "produttore": "Nome del produttore: Hakubaku Australia Pty Ltd",
+      "motivo": "Presenza di tracce dell'allergene senape nel prodotto, non indicato in etichetta nella lista allergeni.",
+      "dataPubblicazione": "28 novembre 2026",
+      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/noodles-soba-biologici",
+      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20di%20richiamo_Noodles%20soba_1795862069.pdf",
+      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/noodles-soba-biologici-908e7bd638.png",
+      "criterioMatch": "LOTTO_E_TMC",
+      "stato": "PASS",
+      "metodoEstrazione": "TESTO_DIGITALE",
+      "note": [
+        "Motivo specifico estratto dal PDF ufficiale"
+      ]
+    },
     {
       "id": "salame-pepe-nero-di-suino-dei-nebrodi",
       "marca": "Fattoria Borrello Soc. Semplice Agricola Borrello A&C",
@@ -371,25 +390,6 @@
       "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-6",
       "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modulo_richiamo_lotto_42A26_sfuso_1795016006.pdf",
       "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/salsiccia-stagionata-6-559c70bf4f.png",
-      "criterioMatch": "LOTTO_E_TMC",
-      "stato": "PASS",
-      "metodoEstrazione": "TESTO_DIGITALE",
-      "note": [
-        "Motivo specifico estratto dal PDF ufficiale"
-      ]
-    },
-    {
-      "id": "salsiccia-stagionata-sv",
-      "marca": "POGGINO SALUMI",
-      "prodotto": "SALSICCIA STAGIONATA S/V",
-      "lotto": "42A26E",
-      "tmc": "30-04-2027",
-      "produttore": "IT 1544L CE",
-      "motivo": "Presenza di Salmonella spp. rilevata nel corso di analisi in autocontrollo effettuate da un cliente.",
-      "dataPubblicazione": "18 novembre 2026",
-      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-sv",
-      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modulo_richiamo_lotto_42A26E_sottovuoto_1795016039.pdf",
-      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/salsiccia-stagionata-sv-50b89088f3.png",
       "criterioMatch": "LOTTO_E_TMC",
       "stato": "PASS",
       "metodoEstrazione": "TESTO_DIGITALE",
