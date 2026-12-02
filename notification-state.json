@@ -171,15 +171,15 @@
     "zucca-grigliata-300g",
     "zucca-grigliata-900g",
     "zucchine-filetti-piccanti-sottolio",
+    "zucchine-limone-e-menta-confettura-extra-biologica",
     "zucchine-rondelle-600g",
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-12-02T14:33:03.092Z",
-  "lastNotificationAt": "2026-12-01T01:13:21.213439+00:00",
+  "lastCheckedAt": "2026-12-02T16:12:47.811Z",
+  "lastNotificationAt": "2026-12-02T16:12:49.230484+00:00",
   "lastNotificationIds": [
-    "salsiccia-stagionata-sv-0",
-    "stick-di-salame-dolce-bio"
+    "zucchine-limone-e-menta-confettura-extra-biologica"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/-4119238295017221212"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/2313585874186370458"
 }
