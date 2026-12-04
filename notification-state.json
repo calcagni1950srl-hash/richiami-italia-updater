@@ -19,6 +19,8 @@
     "antipasto-di-verdure-sottolio",
     "arrosto-di-tacchino-ai-funghi",
     "asparagi-conditi-sottolio",
+    "barretta-proteica-gusto-cioccolato-23",
+    "barretta-proteica-gusto-cioccolato-23-primia",
     "biscotti-frolle-saraceni-66-box",
     "borraccia-di-plastica-500-ml",
     "brie-1-kg-60-neutre",
@@ -66,6 +68,7 @@
     "funghi-champignon-sottolio-0",
     "funghi-misti-sottolio",
     "funghi-misti-sottolio-0",
+    "gelatina-218g4",
     "gelatina-al-gusto-di-uva-verde-e-gusto-di-pesca",
     "gelatina-alla-frutta-200g-x-24",
     "hamburger-di-bufalo-170g-skin",
@@ -76,6 +79,7 @@
     "kg1-pistacchsgusc-spel-mc",
     "la-giardiniera-sottolio-250g",
     "latteria-villa-pinta-iemoli-formaggio",
+    "latteria-villa-pinta-iemoli-formaggio-0",
     "lonza-di-maiale",
     "lorenzo-orlando-ortofrutticola-la-perla",
     "mais-italiano-pop-corn",
@@ -100,6 +104,7 @@
     "pomodoro-ciliegino",
     "pomodoro-datterino",
     "pomodoro-datterino-0",
+    "protein-bar-23-mango",
     "revusco-salame-del-peccato",
     "roccaverano-dop",
     "salame-emiliano",
@@ -162,6 +167,7 @@
     "valtellina-casera-dop-1",
     "veggarella-preparazione-gastronomica-vegetale-base-di-soia-e",
     "veggarella-preparazione-gastronomica-vegetale-base-di-soia-e-0",
+    "vita-good",
     "vitello-tonnato-3",
     "vitello-tonnato-300-g",
     "vitello-tonnato-300g",
@@ -177,10 +183,15 @@
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-12-04T09:43:02.034Z",
-  "lastNotificationAt": "2026-12-03T18:13:49.226727+00:00",
+  "lastCheckedAt": "2026-12-04T17:53:13.248Z",
+  "lastNotificationAt": "2026-12-04T17:55:16.972954+00:00",
   "lastNotificationIds": [
-    "borraccia-di-plastica-500-ml"
+    "barretta-proteica-gusto-cioccolato-23",
+    "barretta-proteica-gusto-cioccolato-23-primia",
+    "vita-good",
+    "protein-bar-23-mango",
+    "latteria-villa-pinta-iemoli-formaggio-0",
+    "gelatina-218g4"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/2895003663006177156"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/4859808489129192977"
 }
