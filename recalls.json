@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-04T17:54:40.610479Z",
+  "generatedAt": "2026-12-05T00:21:31.662709Z",
   "source": "Ministero della Salute",
   "feed": "RSS_avvisi_richiami_osa.xml",
   "totale": 20,
@@ -119,6 +119,26 @@
       "metodoEstrazione": "OCR",
       "note": [
         "Motivo specifico estratto dal PDF ufficiale"
+      ]
+    },
+    {
+      "id": "wurstel-di-tacchino-e-pollo",
+      "marca": "Del Campo",
+      "prodotto": "Wurstel di tacchino e pollo",
+      "lotto": "ABOA 2%",
+      "tmc": "A3O4 2",
+      "produttore": "T_AGA5 L DE",
+      "motivo": "cd un x : _ qpesenza di “Peote ne hè ATE) HO AicHiApatt 159 cCT\\cCHeTvTAa",
+      "dataPubblicazione": "4 dicembre 2026",
+      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wurstel-di-tacchino-e-pollo",
+      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/richiamo%20WURSTEL%20TACCHINO%20POLLO%20DEL%20CAMPO%2004.12.26_1796413577.PDF",
+      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/wurstel-di-tacchino-e-pollo-bb0709e382.png",
+      "criterioMatch": "LOTTO_E_TMC",
+      "stato": "DA_VERIFICARE",
+      "metodoEstrazione": "OCR",
+      "note": [
+        "Motivo specifico estratto dal PDF ufficiale",
+        "TMC da verificare"
       ]
     },
     {
@@ -369,26 +389,6 @@
       "metodoEstrazione": "TESTO_DIGITALE",
       "note": [
         "Motivo specifico estratto dal PDF ufficiale"
-      ]
-    },
-    {
-      "id": "candyness-mix-450ml",
-      "marca": "CANDYNESS SRL",
-      "prodotto": "CANDYNESS MIX 450ML",
-      "lotto": "LOTTI VARI - VEDI SOTTO",
-      "tmc": "VEDI SOTTO",
-      "produttore": "CANDYNESS",
-      "motivo": "ETICHETTA INGREDIENTI NON CONFORME IN QUANTO RIPORTANTE LA PRESENZA DEL COLORANTE E171 (NON PRESENTE) OLTRE CHE MANCANTE DELLA DICITURA DI AVVERTENZA INERENTE AI COLORANTI E102 ED E129 (PUO' INFLUIRE NEGATIVAMENTE SULL'ATTIVITA' E L'ATTENZIONE DEI BAMBINI).",
-      "dataPubblicazione": "23 novembre 2026",
-      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/candyness-mix-450ml",
-      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello_richiamo_o_revoca%20CANDYNESS%20MIX%20450ML%20_2__1795448369.pdf",
-      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/candyness-mix-450ml-eb2074f901.png",
-      "criterioMatch": "LOTTO_E_TMC",
-      "stato": "DA_VERIFICARE",
-      "metodoEstrazione": "TESTO_DIGITALE",
-      "note": [
-        "Motivo specifico estratto dal PDF ufficiale",
-        "TMC da verificare"
       ]
     }
   ]
