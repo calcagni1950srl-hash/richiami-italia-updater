@@ -173,6 +173,7 @@
     "vitello-tonnato-300g",
     "vitello-tonnato-gr-180",
     "vitello-tonnato-gr-180-0",
+    "wurstel-di-tacchino-e-pollo",
     "zucca-filetti-piccanti-250g",
     "zucca-filetti-piccanti-900g",
     "zucca-grigliata-300g",
@@ -183,15 +184,10 @@
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-12-04T19:06:25.443Z",
-  "lastNotificationAt": "2026-12-04T17:55:16.972954+00:00",
+  "lastCheckedAt": "2026-12-05T00:20:25.278Z",
+  "lastNotificationAt": "2026-12-05T00:21:57.641066+00:00",
   "lastNotificationIds": [
-    "barretta-proteica-gusto-cioccolato-23",
-    "barretta-proteica-gusto-cioccolato-23-primia",
-    "vita-good",
-    "protein-bar-23-mango",
-    "latteria-villa-pinta-iemoli-formaggio-0",
-    "gelatina-218g4"
+    "wurstel-di-tacchino-e-pollo"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/4859808489129192977"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/-7406021148299276061"
 }
