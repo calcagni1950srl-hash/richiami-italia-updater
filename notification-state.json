@@ -68,6 +68,10 @@
     "funghi-champignon-sottolio-0",
     "funghi-misti-sottolio",
     "funghi-misti-sottolio-0",
+    "gelatina-218g20-gusto-ananas",
+    "gelatina-218g20-gusto-arancia",
+    "gelatina-218g20-gusto-litchy",
+    "gelatina-218g20-gusto-pesca",
     "gelatina-218g4",
     "gelatina-al-gusto-di-uva-verde-e-gusto-di-pesca",
     "gelatina-alla-frutta-200g-x-24",
@@ -185,10 +189,13 @@
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-12-10T10:27:41.492Z",
-  "lastNotificationAt": "2026-12-07T15:26:54.498891+00:00",
+  "lastCheckedAt": "2026-12-10T15:39:53.198Z",
+  "lastNotificationAt": "2026-12-10T15:42:38.549074+00:00",
   "lastNotificationIds": [
-    "serenityenergia-positiva-gocce-di-litio-spray"
+    "gelatina-218g20-gusto-pesca",
+    "gelatina-218g20-gusto-ananas",
+    "gelatina-218g20-gusto-litchy",
+    "gelatina-218g20-gusto-arancia"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/-4429314768363337500"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/5183049468848358619"
 }
