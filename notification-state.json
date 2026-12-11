@@ -56,6 +56,8 @@
     "duble-5",
     "fagiolini-sottolio",
     "fagiolini-sottolio-0",
+    "farina-di-mais-1",
+    "farina-di-mais-2",
     "fichi-secchi-rinfusa-da-10-kg",
     "filetti-di-alici-olio",
     "filetti-di-cipolle-rosse-al-miele-di-rosmarino-friarielli-e",
@@ -190,10 +192,11 @@
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-12-11T07:48:25.153Z",
-  "lastNotificationAt": "2026-12-11T05:54:40.748120+00:00",
+  "lastCheckedAt": "2026-12-11T23:35:26.268Z",
+  "lastNotificationAt": "2026-12-11T23:35:27.837241+00:00",
   "lastNotificationIds": [
-    "bevanda-aperitivo-analcolico"
+    "farina-di-mais-1",
+    "farina-di-mais-2"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/-7891462243524986386"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/-6704409386375975582"
 }
