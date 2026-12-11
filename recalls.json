@@ -1,12 +1,50 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T05:53:56.520296Z",
+  "generatedAt": "2026-12-11T23:34:34.764685Z",
   "source": "Ministero della Salute",
   "feed": "RSS_avvisi_richiami_osa.xml",
   "totale": 20,
   "pass": 17,
   "daVerificare": 3,
   "recalls": [
+    {
+      "id": "farina-di-mais-1",
+      "marca": "Lunigiana Alimentari - Molino Zangani",
+      "prodotto": "Farina di Mais",
+      "lotto": "0909262 i",
+      "tmc": "30/05/2027",
+      "produttore": "Molino Zangani",
+      "motivo": "Motivo del richiamo: A SEGUITO DI ANALISI DI CONTROLLO SUL PRODOTTO SOPRADESCRITTO SONO RISULTATE DELLE NON CONFORMITA’ DOVUTE ALLA PRESENZA DI FUMONISINE FUORI PARAMETRI DI LEGGE: IL PRODOTTO QUINDI NON VA CONSUMATO PER SICUREZZA.",
+      "dataPubblicazione": "11 dicembre 2026",
+      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-mais-1",
+      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/cartello%20di%20richiamo%20Lunigiana%20Alimentare%20snc_1796994496.pdf",
+      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/farina-di-mais-1-f9664d9ab5.png",
+      "criterioMatch": "LOTTO_E_TMC",
+      "stato": "PASS",
+      "metodoEstrazione": "OCR",
+      "note": [
+        "Motivo specifico estratto dal PDF ufficiale"
+      ]
+    },
+    {
+      "id": "farina-di-mais-2",
+      "marca": "Zangani Mauro e Figli snc",
+      "prodotto": "Farina di Mais",
+      "lotto": "0909262",
+      "tmc": "30/05/27",
+      "produttore": "Molino Frantoio Zangani",
+      "motivo": "Presenza Fumonisine",
+      "dataPubblicazione": "11 dicembre 2026",
+      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-mais-2",
+      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20richiamo%20ZANGANI_1796994499.pdf",
+      "immagine": "",
+      "criterioMatch": "LOTTO_E_TMC",
+      "stato": "PASS",
+      "metodoEstrazione": "OCR",
+      "note": [
+        "Motivo specifico estratto dal PDF ufficiale"
+      ]
+    },
     {
       "id": "gelatina-218g20-gusto-pesca",
       "marca": "XIZHILANG",
@@ -345,44 +383,6 @@
       "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/noodles-soba-biologici",
       "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20di%20richiamo_Noodles%20soba_1795862069.pdf",
       "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/noodles-soba-biologici-908e7bd638.png",
-      "criterioMatch": "LOTTO_E_TMC",
-      "stato": "PASS",
-      "metodoEstrazione": "TESTO_DIGITALE",
-      "note": [
-        "Motivo specifico estratto dal PDF ufficiale"
-      ]
-    },
-    {
-      "id": "salame-pepe-nero-di-suino-dei-nebrodi",
-      "marca": "Fattoria Borrello Soc. Semplice Agricola Borrello A&C",
-      "prodotto": "Salame pepe nero di suino dei nebrodi",
-      "lotto": "SL07/26",
-      "tmc": "11/2026",
-      "produttore": "IT QOP8M CE",
-      "motivo": "PRESENZA DI LYSTERIA MONOCYTOGENES",
-      "dataPubblicazione": "27 novembre 2026",
-      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-pepe-nero-di-suino-dei-nebrodi",
-      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/MODULODIRICHIAMOSALAME_1795775594.pdf",
-      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/salame-pepe-nero-di-suino-dei-nebrodi-38b08ae70e.png",
-      "criterioMatch": "LOTTO_E_TMC",
-      "stato": "PASS",
-      "metodoEstrazione": "OCR",
-      "note": [
-        "Motivo specifico estratto dal PDF ufficiale"
-      ]
-    },
-    {
-      "id": "pesto-di-pistacchio",
-      "marca": "ESSENZA-CARBONE",
-      "prodotto": "PESTO DI PISTACCHIO",
-      "lotto": "LR 246",
-      "tmc": "03-09-2028",
-      "produttore": "Nome del produttore: WORL TRADE FRUIT srl",
-      "motivo": "AFLATOSSINE sopra il valore limite consentito",
-      "dataPubblicazione": "27 novembre 2026",
-      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-di-pistacchio",
-      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/richiamo_Essenza%20Carbone.pdf%201_1795784548.pdf",
-      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/pesto-di-pistacchio-3183bed532.png",
       "criterioMatch": "LOTTO_E_TMC",
       "stato": "PASS",
       "metodoEstrazione": "TESTO_DIGITALE",
