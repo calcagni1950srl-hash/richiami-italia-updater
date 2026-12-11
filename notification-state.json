@@ -21,6 +21,7 @@
     "asparagi-conditi-sottolio",
     "barretta-proteica-gusto-cioccolato-23",
     "barretta-proteica-gusto-cioccolato-23-primia",
+    "bevanda-aperitivo-analcolico",
     "biscotti-frolle-saraceni-66-box",
     "borraccia-di-plastica-500-ml",
     "brie-1-kg-60-neutre",
@@ -189,13 +190,10 @@
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-12-10T15:39:53.198Z",
-  "lastNotificationAt": "2026-12-10T15:42:38.549074+00:00",
+  "lastCheckedAt": "2026-12-11T05:54:39.365Z",
+  "lastNotificationAt": "2026-12-11T05:54:40.748120+00:00",
   "lastNotificationIds": [
-    "gelatina-218g20-gusto-pesca",
-    "gelatina-218g20-gusto-ananas",
-    "gelatina-218g20-gusto-litchy",
-    "gelatina-218g20-gusto-arancia"
+    "bevanda-aperitivo-analcolico"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/5183049468848358619"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/-7891462243524986386"
 }
