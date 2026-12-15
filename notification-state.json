@@ -26,6 +26,7 @@
     "borraccia-di-plastica-500-ml",
     "brie-1-kg-60-neutre",
     "brie-tour-de-marze",
+    "bulgure-quinoa-con-verdure-220g",
     "caciotta-di-pecora-primo-sale",
     "calamaro-patagonico-pulito-aperto",
     "calamaro-patagonico-pulito-aperto-vaschetta",
@@ -78,6 +79,15 @@
     "gelatina-218g4",
     "gelatina-al-gusto-di-uva-verde-e-gusto-di-pesca",
     "gelatina-alla-frutta-200g-x-24",
+    "gelatina-di-frutta-mista-con-zucchero-200g24",
+    "gelatina-di-konjac-gusto-fregola-120g24",
+    "gelatina-di-konjac-gusto-mango-120g24",
+    "gelatina-di-konjac-gusto-pesca-120g24",
+    "gelatina-di-konjac-gusto-pesca-200g24",
+    "gelatina-uva-e-mela-con-zucchero-20024",
+    "gelatina-uva-rossa-120g24",
+    "gelatine-alla-frutta-assortite-gusti-arancia-mela-e-fragola-360g16",
+    "gelatine-di-frutta-al-gusto-di-yogurt-con-zucchero-360g16",
     "hamburger-di-bufalo-170g-skin",
     "hamburger-di-scottona-200g-100x2-skin",
     "hummus-di-ceci-biologico",
@@ -192,11 +202,19 @@
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-12-14T14:11:45.144Z",
-  "lastNotificationAt": "2026-12-11T23:35:27.837241+00:00",
+  "lastCheckedAt": "2026-12-15T07:00:31.390Z",
+  "lastNotificationAt": "2026-12-15T07:03:36.721710+00:00",
   "lastNotificationIds": [
-    "farina-di-mais-1",
-    "farina-di-mais-2"
+    "gelatina-di-konjac-gusto-mango-120g24",
+    "gelatina-di-konjac-gusto-fregola-120g24",
+    "gelatina-di-frutta-mista-con-zucchero-200g24",
+    "gelatina-uva-e-mela-con-zucchero-20024",
+    "gelatine-alla-frutta-assortite-gusti-arancia-mela-e-fragola-360g16",
+    "gelatine-di-frutta-al-gusto-di-yogurt-con-zucchero-360g16",
+    "gelatina-uva-rossa-120g24",
+    "gelatina-di-konjac-gusto-pesca-120g24",
+    "gelatina-di-konjac-gusto-pesca-200g24",
+    "bulgure-quinoa-con-verdure-220g"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/-6704409386375975582"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/-4508892332187247771"
 }
