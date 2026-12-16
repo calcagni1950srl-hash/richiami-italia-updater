@@ -1,12 +1,32 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-15T07:02:53.944169Z",
+  "generatedAt": "2026-12-16T21:58:56.159939Z",
   "source": "Ministero della Salute",
   "feed": "RSS_avvisi_richiami_osa.xml",
   "totale": 20,
   "pass": 19,
   "daVerificare": 1,
   "recalls": [
+    {
+      "id": "cappun-magro-600-g",
+      "marca": "LA GASTRONOMIA LIGURE",
+      "prodotto": "CAPPUN MAGRO 600 g",
+      "lotto": "17/01/27",
+      "tmc": "o 17/01/27 Descrizione peso/volume 600 g",
+      "produttore": "",
+      "motivo": "Avvertenze I consumatori che avessero acquistato il prodotto con scadenza 17/01/27 sono pregati di consumarlo Fotografia del prodotto vedere sotto Immagine1 Immagine2",
+      "dataPubblicazione": "16 dicembre 2026",
+      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cappun-magro-600-g",
+      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/MODULO%20RICHIAMO_Cappun%20magro%20600%20g_1797444663.pdf",
+      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/cappun-magro-600-g-7973747e89.png",
+      "criterioMatch": "LOTTO_E_TMC",
+      "stato": "PASS",
+      "metodoEstrazione": "TESTO_DIGITALE",
+      "note": [
+        "Motivo specifico estratto dal PDF ufficiale",
+        "Produttore non estratto - non usato per il match"
+      ]
+    },
     {
       "id": "gelatina-di-konjac-gusto-mango-120g24",
       "marca": "Xizhilang",
@@ -362,25 +382,6 @@
       "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vita-good",
       "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/CartelloDiRichiamoProtein%20Bar%2023_%20Cioccolato_1796389707.pdf",
       "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/vita-good-0449c100fc.png",
-      "criterioMatch": "LOTTO_E_TMC",
-      "stato": "PASS",
-      "metodoEstrazione": "OCR",
-      "note": [
-        "Motivo specifico estratto dal PDF ufficiale"
-      ]
-    },
-    {
-      "id": "protein-bar-23-mango",
-      "marca": "VITA GOOD",
-      "prodotto": "PROTEIN BAR 23% MANGO",
-      "lotto": "034692",
-      "tmc": "21-10-2027",
-      "produttore": "NUTREND D.S.A.S.",
-      "motivo": "PRESENZA DI GLUTINE CON VALORI SUPERIORI AI 20mg/Kg.",
-      "dataPubblicazione": "4 dicembre 2026",
-      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/protein-bar-23-mango",
-      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/CartelloDiRichiamoProtein%20Bar%2023_%20Mango_1796389709.pdf",
-      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/protein-bar-23-mango-f0b369f46b.png",
       "criterioMatch": "LOTTO_E_TMC",
       "stato": "PASS",
       "metodoEstrazione": "OCR",
