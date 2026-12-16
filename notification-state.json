@@ -34,6 +34,7 @@
     "candy-poke",
     "candyness-mix-450ml",
     "canestro",
+    "cappun-magro-600-g",
     "carciofi-carciofi-al-rosmarino-carciofi-con-gambo-carciofi-con",
     "carciofini-sottolio",
     "carciofini-sottolio-0",
@@ -202,19 +203,10 @@
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-12-16T17:17:36.368Z",
-  "lastNotificationAt": "2026-12-15T07:03:36.721710+00:00",
+  "lastCheckedAt": "2026-12-16T21:57:57.807Z",
+  "lastNotificationAt": "2026-12-16T21:59:08.308697+00:00",
   "lastNotificationIds": [
-    "gelatina-di-konjac-gusto-mango-120g24",
-    "gelatina-di-konjac-gusto-fregola-120g24",
-    "gelatina-di-frutta-mista-con-zucchero-200g24",
-    "gelatina-uva-e-mela-con-zucchero-20024",
-    "gelatine-alla-frutta-assortite-gusti-arancia-mela-e-fragola-360g16",
-    "gelatine-di-frutta-al-gusto-di-yogurt-con-zucchero-360g16",
-    "gelatina-uva-rossa-120g24",
-    "gelatina-di-konjac-gusto-pesca-120g24",
-    "gelatina-di-konjac-gusto-pesca-200g24",
-    "bulgure-quinoa-con-verdure-220g"
+    "cappun-magro-600-g"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/-4508892332187247771"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/768310785712449049"
 }
