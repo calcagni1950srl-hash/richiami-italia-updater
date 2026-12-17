@@ -81,6 +81,7 @@
     "gelatina-al-gusto-di-uva-verde-e-gusto-di-pesca",
     "gelatina-alla-frutta-200g-x-24",
     "gelatina-di-frutta-mista-con-zucchero-200g24",
+    "gelatina-di-konjac-gusto-fragola-120g24",
     "gelatina-di-konjac-gusto-fregola-120g24",
     "gelatina-di-konjac-gusto-mango-120g24",
     "gelatina-di-konjac-gusto-pesca-120g24",
@@ -203,10 +204,10 @@
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-12-17T15:20:09.178Z",
-  "lastNotificationAt": "2026-12-16T21:59:08.308697+00:00",
+  "lastCheckedAt": "2026-12-17T19:04:21.401Z",
+  "lastNotificationAt": "2026-12-17T19:04:23.401149+00:00",
   "lastNotificationIds": [
-    "cappun-magro-600-g"
+    "gelatina-di-konjac-gusto-fragola-120g24"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/768310785712449049"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/-3414255589230493160"
 }
