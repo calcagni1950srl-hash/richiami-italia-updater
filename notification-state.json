@@ -94,6 +94,7 @@
     "hamburger-di-scottona-200g-100x2-skin",
     "hummus-di-ceci-biologico",
     "insalata-di-mare",
+    "intaegratori-alimentari-vari",
     "inverno-cavolfiori-sottolio",
     "kg1-pistacchsgusc-spel-mc",
     "la-giardiniera-sottolio-250g",
@@ -172,6 +173,7 @@
     "tacchino-al-forno",
     "tacchino-arrosto-al-limone-gr-170",
     "tahina-arkan",
+    "te-fitne-green-tea-6x3975g-verde",
     "tiramisu-200g",
     "torta-sole",
     "tortellini-alla-carne-2-confezioni-da-250-g",
@@ -211,16 +213,11 @@
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-12-18T18:59:14.159Z",
-  "lastNotificationAt": "2026-12-18T18:59:15.492173+00:00",
+  "lastCheckedAt": "2026-12-18T19:49:49.846Z",
+  "lastNotificationAt": "2026-12-18T19:53:53.915830+00:00",
   "lastNotificationIds": [
-    "sarde-alla-veneziana-250g",
-    "sarde-alla-veneziana-250g-0",
-    "sarde-alla-veneziana-250g-1",
-    "sarde-alla-veneziana-250g-2",
-    "sarde-alla-veneziana-250g-3",
-    "sarde-alla-veneziana-1kg",
-    "sarde-alla-veneziana-2kg"
+    "intaegratori-alimentari-vari",
+    "te-fitne-green-tea-6x3975g-verde"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/2630779505439925861"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/-5966982794320704711"
 }
