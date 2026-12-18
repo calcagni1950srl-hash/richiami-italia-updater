@@ -153,6 +153,13 @@
     "salsicciotta-con-finocchio-cod-5",
     "salsicciotta-con-finocchio-cod-5-0",
     "salsicciotta-piccante-cod-7",
+    "sarde-alla-veneziana-1kg",
+    "sarde-alla-veneziana-250g",
+    "sarde-alla-veneziana-250g-0",
+    "sarde-alla-veneziana-250g-1",
+    "sarde-alla-veneziana-250g-2",
+    "sarde-alla-veneziana-250g-3",
+    "sarde-alla-veneziana-2kg",
     "serenityenergia-positiva-gocce-di-litio-spray",
     "snack-salato-con-zucchero-ed-edulcoloranti-104g20",
     "snack-sticks-fuetchorizo-80g",
@@ -204,10 +211,16 @@
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-12-18T15:16:26.276Z",
-  "lastNotificationAt": "2026-12-17T19:04:23.401149+00:00",
+  "lastCheckedAt": "2026-12-18T18:59:14.159Z",
+  "lastNotificationAt": "2026-12-18T18:59:15.492173+00:00",
   "lastNotificationIds": [
-    "gelatina-di-konjac-gusto-fragola-120g24"
+    "sarde-alla-veneziana-250g",
+    "sarde-alla-veneziana-250g-0",
+    "sarde-alla-veneziana-250g-1",
+    "sarde-alla-veneziana-250g-2",
+    "sarde-alla-veneziana-250g-3",
+    "sarde-alla-veneziana-1kg",
+    "sarde-alla-veneziana-2kg"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/-3414255589230493160"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/2630779505439925861"
 }
