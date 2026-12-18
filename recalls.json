@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-18T18:57:35.772806Z",
+  "generatedAt": "2026-12-18T19:53:18.538129Z",
   "source": "Ministero della Salute",
   "feed": "RSS_avvisi_richiami_osa.xml",
   "totale": 20,
-  "pass": 19,
-  "daVerificare": 1,
+  "pass": 18,
+  "daVerificare": 2,
   "recalls": [
     {
       "id": "sarde-alla-veneziana-250g",
@@ -139,6 +139,45 @@
       "metodoEstrazione": "TESTO_DIGITALE",
       "note": [
         "Motivo specifico estratto dal PDF ufficiale"
+      ]
+    },
+    {
+      "id": "intaegratori-alimentari-vari",
+      "marca": "Licofarma",
+      "prodotto": "Intaegratori alimentari vari",
+      "lotto": "25A008",
+      "tmc": "01/2028",
+      "produttore": "Licofarma",
+      "motivo": "Etichettatura non conforme. Manca la dicitura «Non superare la dose giornaliera consigliata».",
+      "dataPubblicazione": "18 dicembre 2026",
+      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/intaegratori-alimentari-vari",
+      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Schede%20richiamo%20prodotti%20Licofarma_1797617420.pdf",
+      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/intaegratori-alimentari-vari-063aa49fbf.png",
+      "criterioMatch": "LOTTO_E_TMC",
+      "stato": "PASS",
+      "metodoEstrazione": "OCR",
+      "note": [
+        "Motivo specifico estratto dal PDF ufficiale"
+      ]
+    },
+    {
+      "id": "te-fitne-green-tea-6x3975g-verde",
+      "marca": "FITNE",
+      "prodotto": "TE FITNE GREEN TEA 6X39.75G VERDE",
+      "lotto": "TUTTI I LOTTI",
+      "tmc": "TUTTI",
+      "produttore": "FITNE",
+      "motivo": "PRESENZA DI UN INGREDIENTE NOVEL FOODS PRESENCE OF A NOVEL FOOD INGRIDIENT",
+      "dataPubblicazione": "18 dicembre 2026",
+      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/te-fitne-green-tea-6x3975g-verde",
+      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/CARTELLO%20DI%20RICHIAMO_1797617536.pdf",
+      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/te-fitne-green-tea-6x3975g-verde-f7a4960d3b.png",
+      "criterioMatch": "LOTTO_E_TMC",
+      "stato": "DA_VERIFICARE",
+      "metodoEstrazione": "TESTO_DIGITALE",
+      "note": [
+        "Motivo specifico estratto dal PDF ufficiale",
+        "TMC da verificare"
       ]
     },
     {
@@ -344,44 +383,6 @@
       "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-di-konjac-gusto-pesca-200g24",
       "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Greenmarket%20gelatina%20pesca%20200g._1797264254.pdf",
       "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/gelatina-di-konjac-gusto-pesca-200g24-310efea78d.png",
-      "criterioMatch": "LOTTO_E_TMC",
-      "stato": "PASS",
-      "metodoEstrazione": "OCR",
-      "note": [
-        "Motivo specifico estratto dal PDF ufficiale"
-      ]
-    },
-    {
-      "id": "bulgure-quinoa-con-verdure-220g",
-      "marca": "PRENDI E GUSTA",
-      "prodotto": "Bulgur_e quinoa con verdure 220g",
-      "lotto": "163527-63528-63816 1",
-      "tmc": "24-02-2028",
-      "produttore": "__________________________________________",
-      "motivo": "dei richiamo Presenza di Clorpirifos",
-      "dataPubblicazione": "14 dicembre 2026",
-      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bulgure-quinoa-con-verdure-220g",
-      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello%20di%20richiamo_1797264355.pdf",
-      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/bulgure-quinoa-con-verdure-220g-9356cee77c.png",
-      "criterioMatch": "LOTTO_E_TMC",
-      "stato": "PASS",
-      "metodoEstrazione": "TESTO_DIGITALE",
-      "note": [
-        "Motivo specifico estratto dal PDF ufficiale"
-      ]
-    },
-    {
-      "id": "farina-di-mais-1",
-      "marca": "Lunigiana Alimentari - Molino Zangani",
-      "prodotto": "Farina di Mais",
-      "lotto": "0909262 i",
-      "tmc": "30/05/2027",
-      "produttore": "Molino Zangani",
-      "motivo": "Motivo del richiamo: A SEGUITO DI ANALISI DI CONTROLLO SUL PRODOTTO SOPRADESCRITTO SONO RISULTATE DELLE NON CONFORMITA’ DOVUTE ALLA PRESENZA DI FUMONISINE FUORI PARAMETRI DI LEGGE: IL PRODOTTO QUINDI NON VA CONSUMATO PER SICUREZZA.",
-      "dataPubblicazione": "11 dicembre 2026",
-      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-mais-1",
-      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/cartello%20di%20richiamo%20Lunigiana%20Alimentare%20snc_1796994496.pdf",
-      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/farina-di-mais-1-f9664d9ab5.png",
       "criterioMatch": "LOTTO_E_TMC",
       "stato": "PASS",
       "metodoEstrazione": "OCR",
