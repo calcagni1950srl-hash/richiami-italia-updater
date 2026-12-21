@@ -110,6 +110,9 @@
     "noodles-soba-biologici",
     "pancetta-affumicata-sottovuoto",
     "pancetta-affumicata-sottovuoto-0",
+    "panettone-artigianale-ai-frutti-di-bosco",
+    "panettone-artigianale-veneziane",
+    "panettoni-artigianali-5-diverse-varieta",
     "passata-di-pomodoro",
     "pasta-di-salame-con-finocchio-cod-497",
     "pasta-di-salame-con-pepe-cod-771",
@@ -213,11 +216,12 @@
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-12-21T17:03:01.988Z",
-  "lastNotificationAt": "2026-12-18T19:53:53.915830+00:00",
+  "lastCheckedAt": "2026-12-21T23:03:39.752Z",
+  "lastNotificationAt": "2026-12-21T23:03:41.320980+00:00",
   "lastNotificationIds": [
-    "intaegratori-alimentari-vari",
-    "te-fitne-green-tea-6x3975g-verde"
+    "panettone-artigianale-ai-frutti-di-bosco",
+    "panettone-artigianale-veneziane",
+    "panettoni-artigianali-5-diverse-varieta"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/-5966982794320704711"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/-8820049237959420971"
 }
