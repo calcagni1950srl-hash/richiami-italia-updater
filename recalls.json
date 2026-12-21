@@ -1,12 +1,72 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-18T19:53:18.538129Z",
+  "generatedAt": "2026-12-21T23:02:33.487120Z",
   "source": "Ministero della Salute",
   "feed": "RSS_avvisi_richiami_osa.xml",
   "totale": 20,
-  "pass": 18,
-  "daVerificare": 2,
+  "pass": 15,
+  "daVerificare": 5,
   "recalls": [
+    {
+      "id": "panettone-artigianale-ai-frutti-di-bosco",
+      "marca": "La Rosa s.r.l.",
+      "prodotto": "Panettone artigianale ai frutti di bosco",
+      "lotto": "Data di produzione fino al 17/12/26",
+      "tmc": "-",
+      "produttore": "La Rosa s.r.l.",
+      "motivo": "Presenza di allergene SOIA e MANDORLE non dichiarato in etichetta",
+      "dataPubblicazione": "21 dicembre 2026",
+      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panettone-artigianale-ai-frutti-di-bosco",
+      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%20panettoni%20artigianali_La%20rosa%20s.r.l._Assenza%20SOIA%20e%20MANDORLE%20in%20etichetta_1797867682.pdf",
+      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/panettone-artigianale-ai-frutti-di-bosco-43ee0e9134.png",
+      "criterioMatch": "LOTTO_E_TMC",
+      "stato": "DA_VERIFICARE",
+      "metodoEstrazione": "TESTO_DIGITALE",
+      "note": [
+        "Motivo specifico estratto dal PDF ufficiale",
+        "TMC da verificare"
+      ]
+    },
+    {
+      "id": "panettone-artigianale-veneziane",
+      "marca": "La Rosa s.r.l.",
+      "prodotto": "Panettone artigianale veneziane",
+      "lotto": "Data di produzione fino al 17/12/26",
+      "tmc": "-",
+      "produttore": "La Rosa s.r.l.",
+      "motivo": "Presenza di allergene MANDORLE non dichiarato in etichetta",
+      "dataPubblicazione": "21 dicembre 2026",
+      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panettone-artigianale-veneziane",
+      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%20panettoni%20artigianali_La%20rosa%20s.r.l._Assenza%20MANDORLE%20in%20etichetta_1797867833.pdf",
+      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/panettone-artigianale-veneziane-43ee0e9134.png",
+      "criterioMatch": "LOTTO_E_TMC",
+      "stato": "DA_VERIFICARE",
+      "metodoEstrazione": "TESTO_DIGITALE",
+      "note": [
+        "Motivo specifico estratto dal PDF ufficiale",
+        "TMC da verificare"
+      ]
+    },
+    {
+      "id": "panettoni-artigianali-5-diverse-varieta",
+      "marca": "La Rosa s.r.l.",
+      "prodotto": "Panettoni artigianali (5 diverse varietà)",
+      "lotto": "Data di produzione fino al 17/12/26",
+      "tmc": "-",
+      "produttore": "La Rosa s.r.l.",
+      "motivo": "Presenza di allergene SOIA non dichiarato in etichetta",
+      "dataPubblicazione": "21 dicembre 2026",
+      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panettoni-artigianali-5-diverse-varieta",
+      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%20panettoni%20artigianali_La%20rosa%20s.r.l._Assenza%20SOIA%20in%20etichetta_1797868386.pdf",
+      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/panettoni-artigianali-5-diverse-varieta-43ee0e9134.png",
+      "criterioMatch": "LOTTO_E_TMC",
+      "stato": "DA_VERIFICARE",
+      "metodoEstrazione": "TESTO_DIGITALE",
+      "note": [
+        "Motivo specifico estratto dal PDF ufficiale",
+        "TMC da verificare"
+      ]
+    },
     {
       "id": "sarde-alla-veneziana-250g",
       "marca": "Fresche Bontà",
@@ -326,63 +386,6 @@
       "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatine-di-frutta-al-gusto-di-yogurt-con-zucchero-360g16",
       "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Greenmarket.GELATINA%20AL%20GUSTO%20DI%20YORGUT%20360G%2016_1797263619.pdf",
       "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/gelatine-di-frutta-al-gusto-di-yogurt-con-zucchero-360g16-1aea8ce19c.png",
-      "criterioMatch": "LOTTO_E_TMC",
-      "stato": "PASS",
-      "metodoEstrazione": "OCR",
-      "note": [
-        "Motivo specifico estratto dal PDF ufficiale"
-      ]
-    },
-    {
-      "id": "gelatina-uva-rossa-120g24",
-      "marca": "Xizhilang",
-      "prodotto": "Gelatina uva rossa 120g*24",
-      "lotto": "3026",
-      "tmc": "07.08.2027",
-      "produttore": "Nome del produttore",
-      "motivo": "PRODOTTO CONTIENE L'ADDITIVO E425 FARINA DI KONJAC, A CONTATTO CON LIQUIDI SI ESPANDE RISCHIO DI OSTRUZIONE DELLE VIE AEREE PUO ESSERE LETALE",
-      "dataPubblicazione": "14 dicembre 2026",
-      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-uva-rossa-120g24",
-      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Greenmatket%20gelatina%20uva%20rossa_1797263699.pdf",
-      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/gelatina-uva-rossa-120g24-7865d3b78a.png",
-      "criterioMatch": "LOTTO_E_TMC",
-      "stato": "PASS",
-      "metodoEstrazione": "OCR",
-      "note": [
-        "Motivo specifico estratto dal PDF ufficiale"
-      ]
-    },
-    {
-      "id": "gelatina-di-konjac-gusto-pesca-120g24",
-      "marca": "Xizhilang",
-      "prodotto": "Gelatina di Konjac gusto pesca 120g*24",
-      "lotto": "302602",
-      "tmc": "14.08.2028",
-      "produttore": "Nome del produttore",
-      "motivo": "prodotto contiene l'additivo e425 farina di konjac a contatto con liquidi si espande, rischio di ostruzione delle vie aeree puo essere letale",
-      "dataPubblicazione": "14 dicembre 2026",
-      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-di-konjac-gusto-pesca-120g24",
-      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Green%20market%20pesca%20120g%2024_1797263782.pdf",
-      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/gelatina-di-konjac-gusto-pesca-120g24-300aa3aa11.png",
-      "criterioMatch": "LOTTO_E_TMC",
-      "stato": "PASS",
-      "metodoEstrazione": "OCR",
-      "note": [
-        "Motivo specifico estratto dal PDF ufficiale"
-      ]
-    },
-    {
-      "id": "gelatina-di-konjac-gusto-pesca-200g24",
-      "marca": "Xizhilang",
-      "prodotto": "Gelatina di Konjac gusto pesca 200g*24",
-      "lotto": "3026",
-      "tmc": "13.05.2027",
-      "produttore": "Nome del produttore",
-      "motivo": "prodotto contiene l'additivo e425 farina di konjac a contatto con liquidi si espande, rischio di ostruzione delle vie aeree puo essere letale",
-      "dataPubblicazione": "14 dicembre 2026",
-      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-di-konjac-gusto-pesca-200g24",
-      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Greenmarket%20gelatina%20pesca%20200g._1797264254.pdf",
-      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/gelatina-di-konjac-gusto-pesca-200g24-310efea78d.png",
       "criterioMatch": "LOTTO_E_TMC",
       "stato": "PASS",
       "metodoEstrazione": "OCR",
