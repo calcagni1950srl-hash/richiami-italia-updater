@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-22T15:54:31.120710Z",
+  "generatedAt": "2026-12-22T21:29:49.192797Z",
   "source": "Ministero della Salute",
   "feed": "RSS_avvisi_richiami_osa.xml",
   "totale": 20,
-  "pass": 14,
-  "daVerificare": 6,
+  "pass": 12,
+  "daVerificare": 8,
   "recalls": [
     {
       "id": "millefogliekonafabasbusa-fatirbarahbaklavagateaushabakia",
@@ -22,6 +22,46 @@
       "criterioMatch": "LOTTO_E_TMC",
       "stato": "DA_VERIFICARE",
       "metodoEstrazione": "OCR",
+      "note": [
+        "Motivo specifico estratto dal PDF ufficiale",
+        "TMC da verificare"
+      ]
+    },
+    {
+      "id": "sarde-alla-veneziana-250g-4",
+      "marca": "Cucina Nostrana Srl Unipersonale",
+      "prodotto": "Sarde alla veneziana 250g",
+      "lotto": "26491-26492-26493-26494",
+      "tmc": "Descrizione peso/volume unità di vendita: 250g",
+      "produttore": "2340 UE IT",
+      "motivo": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818",
+      "dataPubblicazione": "22 dicembre 2026",
+      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g-4",
+      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026491%2026492%2026493%2026494%20Sarde%20alla%20Veneziana%20porz%20CN%20_1__1797963351.pdf",
+      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/sarde-alla-veneziana-250g-4-0682e5acc2.png",
+      "criterioMatch": "LOTTO_E_TMC",
+      "stato": "DA_VERIFICARE",
+      "metodoEstrazione": "TESTO_DIGITALE",
+      "note": [
+        "Motivo specifico estratto dal PDF ufficiale",
+        "TMC da verificare"
+      ]
+    },
+    {
+      "id": "sarde-alla-veneziana-250g-5",
+      "marca": "I FRESCHISSIMI",
+      "prodotto": "Sarde alla veneziana 250g",
+      "lotto": "26486-26492",
+      "tmc": "Descrizione peso/volume unità di vendita: 250g",
+      "produttore": "2340 UE IT",
+      "motivo": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818",
+      "dataPubblicazione": "22 dicembre 2026",
+      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g-5",
+      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026486%2026492%20Sarde%20alla%20Veneziana%20porz%20ALI%20_2__1797963842.pdf",
+      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/sarde-alla-veneziana-250g-5-2a1dadf9e4.png",
+      "criterioMatch": "LOTTO_E_TMC",
+      "stato": "DA_VERIFICARE",
+      "metodoEstrazione": "TESTO_DIGITALE",
       "note": [
         "Motivo specifico estratto dal PDF ufficiale",
         "TMC da verificare"
@@ -107,26 +147,6 @@
       ]
     },
     {
-      "id": "sarde-alla-veneziana-250g-0",
-      "marca": "Cucina Nostrana Srl Unipersonale",
-      "prodotto": "Sarde alla veneziana 250g",
-      "lotto": "26491-26492-26493-26494",
-      "tmc": "Descrizione peso/volume unità di vendita: 250g",
-      "produttore": "2340 UE IT",
-      "motivo": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818",
-      "dataPubblicazione": "18 dicembre 2026",
-      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g-0",
-      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026491_26492_26493_26494%20Sarde%20veneziana%20porz%20CN_1797608210.pdf",
-      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/sarde-alla-veneziana-250g-0-0682e5acc2.png",
-      "criterioMatch": "LOTTO_E_TMC",
-      "stato": "DA_VERIFICARE",
-      "metodoEstrazione": "TESTO_DIGITALE",
-      "note": [
-        "Motivo specifico estratto dal PDF ufficiale",
-        "TMC da verificare"
-      ]
-    },
-    {
       "id": "sarde-alla-veneziana-250g-1",
       "marca": "La Gastronomica",
       "prodotto": "Sarde alla veneziana 250g",
@@ -157,25 +177,6 @@
       "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g-2",
       "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026491%20e%2026492%20Sarde%20alla%20Veneziana%20porz%20CIA_1797608792.pdf",
       "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/sarde-alla-veneziana-250g-2-cd752170fb.png",
-      "criterioMatch": "LOTTO_E_TMC",
-      "stato": "PASS",
-      "metodoEstrazione": "TESTO_DIGITALE",
-      "note": [
-        "Motivo specifico estratto dal PDF ufficiale"
-      ]
-    },
-    {
-      "id": "sarde-alla-veneziana-250g-3",
-      "marca": "I FRESCHISSIMI",
-      "prodotto": "Sarde alla veneziana 250g",
-      "lotto": "26486-26492",
-      "tmc": "28.11-1.12.2026",
-      "produttore": "2340 UE IT",
-      "motivo": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818",
-      "dataPubblicazione": "18 dicembre 2026",
-      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g-3",
-      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026486_26492%20Sarde%20venez%20porz%20ALI_1797608879.pdf",
-      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/sarde-alla-veneziana-250g-3-2a1dadf9e4.png",
       "criterioMatch": "LOTTO_E_TMC",
       "stato": "PASS",
       "metodoEstrazione": "TESTO_DIGITALE",
@@ -258,6 +259,45 @@
       "note": [
         "Motivo specifico estratto dal PDF ufficiale",
         "TMC da verificare"
+      ]
+    },
+    {
+      "id": "sarde-alla-veneziana-250g-0",
+      "marca": "Cucina Nostrana Srl Unipersonale",
+      "prodotto": "Sarde alla veneziana 250g",
+      "lotto": "26491-26492-26493-26494",
+      "tmc": "Descrizione peso/volume unità di vendita: 250g",
+      "produttore": "2340 UE IT",
+      "motivo": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818",
+      "dataPubblicazione": "18 dicembre 2026",
+      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g-0",
+      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026491_26492_26493_26494%20Sarde%20veneziana%20porz%20CN_1797608210.pdf",
+      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/sarde-alla-veneziana-250g-0-0682e5acc2.png",
+      "criterioMatch": "LOTTO_E_TMC",
+      "stato": "DA_VERIFICARE",
+      "metodoEstrazione": "TESTO_DIGITALE",
+      "note": [
+        "Motivo specifico estratto dal PDF ufficiale",
+        "TMC da verificare"
+      ]
+    },
+    {
+      "id": "sarde-alla-veneziana-250g-3",
+      "marca": "I FRESCHISSIMI",
+      "prodotto": "Sarde alla veneziana 250g",
+      "lotto": "26486-26492",
+      "tmc": "28.11-1.12.2026",
+      "produttore": "2340 UE IT",
+      "motivo": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818",
+      "dataPubblicazione": "18 dicembre 2026",
+      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g-3",
+      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026486_26492%20Sarde%20venez%20porz%20ALI_1797608879.pdf",
+      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/sarde-alla-veneziana-250g-3-2a1dadf9e4.png",
+      "criterioMatch": "LOTTO_E_TMC",
+      "stato": "PASS",
+      "metodoEstrazione": "TESTO_DIGITALE",
+      "note": [
+        "Motivo specifico estratto dal PDF ufficiale"
       ]
     },
     {
@@ -349,44 +389,6 @@
       "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-di-frutta-mista-con-zucchero-200g24",
       "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Greenmarket%20gelatina%20frutta%20mista%20con%20zucchero_1797262968.pdf",
       "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/gelatina-di-frutta-mista-con-zucchero-200g24-c1b72cdaa6.png",
-      "criterioMatch": "LOTTO_E_TMC",
-      "stato": "PASS",
-      "metodoEstrazione": "OCR",
-      "note": [
-        "Motivo specifico estratto dal PDF ufficiale"
-      ]
-    },
-    {
-      "id": "gelatina-uva-e-mela-con-zucchero-20024",
-      "marca": "Xizhilang",
-      "prodotto": "Gelatina uva e mela con zucchero 200*24",
-      "lotto": "302602",
-      "tmc": "23.04.2027",
-      "produttore": "Nome del produttore",
-      "motivo": "prodotto contiene l'additivo e425 farina di konjac a contatto con liquidi si espande, rischio di ostruzione delle vie aeree puo essere letale",
-      "dataPubblicazione": "14 dicembre 2026",
-      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-uva-e-mela-con-zucchero-20024",
-      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/greenmarket%20gelatina%20uva%20e%20mela_1797263050.pdf",
-      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/gelatina-uva-e-mela-con-zucchero-20024-713deb345d.png",
-      "criterioMatch": "LOTTO_E_TMC",
-      "stato": "PASS",
-      "metodoEstrazione": "OCR",
-      "note": [
-        "Motivo specifico estratto dal PDF ufficiale"
-      ]
-    },
-    {
-      "id": "gelatine-alla-frutta-assortite-gusti-arancia-mela-e-fragola-360g16",
-      "marca": "Xizhilang",
-      "prodotto": "Gelatine alla frutta assortite gusti arancia mela e fragola 360g*16",
-      "lotto": "302602",
-      "tmc": "10.08.2027",
-      "produttore": "Nome del produttore",
-      "motivo": "prodotto contiene l'additivo e425 farina di konjac a contatto con liquidi si espande, rischio di ostruzione delle vie aeree puo essere letale",
-      "dataPubblicazione": "14 dicembre 2026",
-      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatine-alla-frutta-assortite-gusti-arancia-mela-e-fragola-360g16",
-      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Greenmarket%20GELATINE%20ALLA%20FRUTTA%20ASSORTITE%20%20360G%2016_1797263538.pdf",
-      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/gelatine-alla-frutta-assortite-gusti-arancia-mela-e-fragola-360g16-5c43077d6d.png",
       "criterioMatch": "LOTTO_E_TMC",
       "stato": "PASS",
       "metodoEstrazione": "OCR",
