@@ -164,6 +164,8 @@
     "sarde-alla-veneziana-250g-1",
     "sarde-alla-veneziana-250g-2",
     "sarde-alla-veneziana-250g-3",
+    "sarde-alla-veneziana-250g-4",
+    "sarde-alla-veneziana-250g-5",
     "sarde-alla-veneziana-2kg",
     "serenityenergia-positiva-gocce-di-litio-spray",
     "snack-salato-con-zucchero-ed-edulcoloranti-104g20",
@@ -217,10 +219,11 @@
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-12-22T18:07:06.250Z",
-  "lastNotificationAt": "2026-12-22T15:55:35.708676+00:00",
+  "lastCheckedAt": "2026-12-22T21:30:46.138Z",
+  "lastNotificationAt": "2026-12-22T21:30:47.635063+00:00",
   "lastNotificationIds": [
-    "millefogliekonafabasbusa-fatirbarahbaklavagateaushabakia"
+    "sarde-alla-veneziana-250g-4",
+    "sarde-alla-veneziana-250g-5"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/7172607329587178024"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/4178312523854092446"
 }
