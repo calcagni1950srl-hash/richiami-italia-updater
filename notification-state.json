@@ -114,6 +114,7 @@
     "pancetta-affumicata-sottovuoto-0",
     "panettone-artigianale-ai-frutti-di-bosco",
     "panettone-artigianale-veneziane",
+    "panettone-bianco-800g",
     "panettoni-artigianali-5-diverse-varieta",
     "passata-di-pomodoro",
     "pasta-di-salame-con-finocchio-cod-497",
@@ -129,6 +130,7 @@
     "pomodoro-ciliegino",
     "pomodoro-datterino",
     "pomodoro-datterino-0",
+    "prodotti-dolciari-da-forno-fini",
     "protein-bar-23-mango",
     "revusco-salame-del-peccato",
     "roccaverano-dop",
@@ -221,11 +223,11 @@
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-12-23T17:24:34.832Z",
-  "lastNotificationAt": "2026-12-23T17:26:01.519046+00:00",
+  "lastCheckedAt": "2026-12-23T19:02:27.773Z",
+  "lastNotificationAt": "2026-12-23T19:02:28.863194+00:00",
   "lastNotificationIds": [
-    "xzl-gelatina-alla-frutta-mix",
-    "pan-di-zenzero-25-g-omini-singoli"
+    "prodotti-dolciari-da-forno-fini",
+    "panettone-bianco-800g"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/-1036951101746903230"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/3255307172118573161"
 }
