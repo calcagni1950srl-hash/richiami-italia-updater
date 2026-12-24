@@ -91,6 +91,7 @@
     "gelatina-uva-rossa-120g24",
     "gelatine-alla-frutta-assortite-gusti-arancia-mela-e-fragola-360g16",
     "gelatine-di-frutta-al-gusto-di-yogurt-con-zucchero-360g16",
+    "grinder-four-peppers",
     "hamburger-di-bufalo-170g-skin",
     "hamburger-di-scottona-200g-100x2-skin",
     "hummus-di-ceci-biologico",
@@ -224,10 +225,10 @@
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-12-24T21:22:59.179Z",
-  "lastNotificationAt": "2026-12-24T21:24:20.164798+00:00",
+  "lastCheckedAt": "2026-12-24T22:59:04.955Z",
+  "lastNotificationAt": "2026-12-24T22:59:06.303875+00:00",
   "lastNotificationIds": [
-    "6-uova-fresche-di-categoria-da-galline-allevate-allaperto"
+    "grinder-four-peppers"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/9211739978911047461"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/-5113184136385689501"
 }
