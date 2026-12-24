@@ -5,6 +5,7 @@
   "notifiedIds": [
     "10-uova-fresche-italiane",
     "6-uova-fresche-da-allevamento-terra-m-categoria",
+    "6-uova-fresche-di-categoria-da-galline-allevate-allaperto",
     "acqua-minerale-naturale",
     "aglio-al-peperoncino-aglio-alle-erbe-aglio-alle-erbe-aromatiche",
     "aglio-orsino-boccioli-di-tarassaco-borragine-erbe-aromatiche",
@@ -223,11 +224,10 @@
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-12-24T17:17:56.923Z",
-  "lastNotificationAt": "2026-12-23T19:02:28.863194+00:00",
+  "lastCheckedAt": "2026-12-24T21:22:59.179Z",
+  "lastNotificationAt": "2026-12-24T21:24:20.164798+00:00",
   "lastNotificationIds": [
-    "prodotti-dolciari-da-forno-fini",
-    "panettone-bianco-800g"
+    "6-uova-fresche-di-categoria-da-galline-allevate-allaperto"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/3255307172118573161"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/9211739978911047461"
 }
