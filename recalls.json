@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-29T19:05:49.184776Z",
+  "generatedAt": "2026-12-29T21:14:43.146926Z",
   "source": "Ministero della Salute",
   "feed": "RSS_avvisi_richiami_osa.xml",
   "totale": 20,
-  "pass": 10,
-  "daVerificare": 10,
+  "pass": 9,
+  "daVerificare": 11,
   "recalls": [
     {
       "id": "gin-tonic-3-tubi",
@@ -24,6 +24,26 @@
       "metodoEstrazione": "OCR",
       "note": [
         "Motivo specifico estratto dal PDF ufficiale"
+      ]
+    },
+    {
+      "id": "baguette",
+      "marca": "ONE SRL",
+      "prodotto": "Baguette",
+      "lotto": "DAL 19/12 FINO AL 26/12/26",
+      "tmc": "19/12 - 26/12",
+      "produttore": "ONE SRL",
+      "motivo": "MANCATA PRESENZA DELL'INDICAZIONE DELL'ALLERGENE LATTE E MANCATA EVIDENZIAZIONE DELL'ALLERGENE LATTE.",
+      "dataPubblicazione": "29 dicembre 2026",
+      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/baguette",
+      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20di%20richiamo%20baguette%20ONE%20S.R.L._1798567500.pdf",
+      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/baguette-d25a4a1fa2.png",
+      "criterioMatch": "LOTTO_E_TMC",
+      "stato": "DA_VERIFICARE",
+      "metodoEstrazione": "OCR",
+      "note": [
+        "Motivo specifico estratto dal PDF ufficiale",
+        "TMC da verificare"
       ]
     },
     {
@@ -371,25 +391,6 @@
       "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-1kg",
       "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026482_26483%20Sarde%20alla%20veneziana%201kg_1797608966.pdf",
       "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/sarde-alla-veneziana-1kg-a1f206edfb.png",
-      "criterioMatch": "LOTTO_E_TMC",
-      "stato": "PASS",
-      "metodoEstrazione": "TESTO_DIGITALE",
-      "note": [
-        "Motivo specifico estratto dal PDF ufficiale"
-      ]
-    },
-    {
-      "id": "sarde-alla-veneziana-2kg",
-      "marca": "Cucina Nostrana Srl Unipersonale",
-      "prodotto": "Sarde alla veneziana 2kg",
-      "lotto": "26482",
-      "tmc": "29-12-2026",
-      "produttore": "2340 UE IT",
-      "motivo": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818",
-      "dataPubblicazione": "18 dicembre 2026",
-      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-2kg",
-      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026482%20Sarde%20alla%20Veneziana%202kg_1797609054.pdf",
-      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/sarde-alla-veneziana-2kg-d234a087bf.png",
       "criterioMatch": "LOTTO_E_TMC",
       "stato": "PASS",
       "metodoEstrazione": "TESTO_DIGITALE",
