@@ -1,12 +1,31 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-24T22:58:26.004402Z",
+  "generatedAt": "2026-12-29T19:05:49.184776Z",
   "source": "Ministero della Salute",
   "feed": "RSS_avvisi_richiami_osa.xml",
   "totale": 20,
   "pass": 10,
   "daVerificare": 10,
   "recalls": [
+    {
+      "id": "gin-tonic-3-tubi",
+      "marca": "Regional",
+      "prodotto": "Gin & Tonic 3 tubi",
+      "lotto": "L 6220901",
+      "tmc": "31/05/28",
+      "produttore": "The Select Brand - Poligono Industrial",
+      "motivo": "possibile presenze di semi di Abrus Precatorius",
+      "dataPubblicazione": "29 dicembre 2026",
+      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gin-tonic-3-tubi",
+      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%20Regional%20Gin%20e%20Tonic%203%20tubi%20ver%204_1798549695.pdf",
+      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/gin-tonic-3-tubi-3bd02ed3eb.png",
+      "criterioMatch": "LOTTO_E_TMC",
+      "stato": "PASS",
+      "metodoEstrazione": "OCR",
+      "note": [
+        "Motivo specifico estratto dal PDF ufficiale"
+      ]
+    },
     {
       "id": "6-uova-fresche-di-categoria-da-galline-allevate-allaperto",
       "marca": "Azienda Agricola FORTUNA di Fortuna Michela",
@@ -374,25 +393,6 @@
       "criterioMatch": "LOTTO_E_TMC",
       "stato": "PASS",
       "metodoEstrazione": "TESTO_DIGITALE",
-      "note": [
-        "Motivo specifico estratto dal PDF ufficiale"
-      ]
-    },
-    {
-      "id": "intaegratori-alimentari-vari",
-      "marca": "Licofarma",
-      "prodotto": "Intaegratori alimentari vari",
-      "lotto": "25A008",
-      "tmc": "01/2028",
-      "produttore": "Licofarma",
-      "motivo": "Etichettatura non conforme. Manca la dicitura «Non superare la dose giornaliera consigliata».",
-      "dataPubblicazione": "18 dicembre 2026",
-      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/intaegratori-alimentari-vari",
-      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Schede%20richiamo%20prodotti%20Licofarma_1797617420.pdf",
-      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/intaegratori-alimentari-vari-063aa49fbf.png",
-      "criterioMatch": "LOTTO_E_TMC",
-      "stato": "PASS",
-      "metodoEstrazione": "OCR",
       "note": [
         "Motivo specifico estratto dal PDF ufficiale"
       ]
