@@ -91,6 +91,7 @@
     "gelatina-uva-rossa-120g24",
     "gelatine-alla-frutta-assortite-gusti-arancia-mela-e-fragola-360g16",
     "gelatine-di-frutta-al-gusto-di-yogurt-con-zucchero-360g16",
+    "gin-tonic-3-tubi",
     "grinder-four-peppers",
     "hamburger-di-bufalo-170g-skin",
     "hamburger-di-scottona-200g-100x2-skin",
@@ -225,10 +226,10 @@
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-12-29T12:36:34.717Z",
-  "lastNotificationAt": "2026-12-24T22:59:06.303875+00:00",
+  "lastCheckedAt": "2026-12-29T19:04:40.008Z",
+  "lastNotificationAt": "2026-12-29T19:06:10.718665+00:00",
   "lastNotificationIds": [
-    "grinder-four-peppers"
+    "gin-tonic-3-tubi"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/-5113184136385689501"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/8127276533254640401"
 }
