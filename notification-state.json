@@ -57,6 +57,7 @@
     "confettura-extra-di-mele-cotogne",
     "confettura-extra-di-mirtilli",
     "cooperlat-soc-coop-agr",
+    "delief-gelatina-con-edulcoranti-120g60-gusto-mango",
     "duble-5",
     "fagiolini-sottolio",
     "fagiolini-sottolio-0",
@@ -227,10 +228,10 @@
     "zuppa-toscana-500-g",
     "zuppa-toscana-500-g-0"
   ],
-  "lastCheckedAt": "2026-12-31T09:29:53.420Z",
-  "lastNotificationAt": "2026-12-29T21:15:40.824292+00:00",
+  "lastCheckedAt": "2026-12-31T16:47:21.751Z",
+  "lastNotificationAt": "2026-12-31T16:49:14.803699+00:00",
   "lastNotificationIds": [
-    "baguette"
+    "delief-gelatina-con-edulcoranti-120g60-gusto-mango"
   ],
-  "lastFirebaseMessageId": "projects/richiami-italia/messages/-7696025121563328053"
+  "lastFirebaseMessageId": "projects/richiami-italia/messages/8183143761641551014"
 }
