@@ -1,12 +1,31 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-29T21:14:43.146926Z",
+  "generatedAt": "2026-12-31T16:48:57.911739Z",
   "source": "Ministero della Salute",
   "feed": "RSS_avvisi_richiami_osa.xml",
   "totale": 20,
   "pass": 9,
   "daVerificare": 11,
   "recalls": [
+    {
+      "id": "delief-gelatina-con-edulcoranti-120g60-gusto-mango",
+      "marca": "DELIEF",
+      "prodotto": "Delief Gelatina con edulcoranti 120g*60 (gusto mango)",
+      "lotto": "Marchio di identificazione dello stabilimento/del produttore: |DELIEF",
+      "tmc": "22.03.2028",
+      "produttore": "DELIEF",
+      "motivo": "Il prodotto in oggetto non è conforme alla vendita in quanto presenta allergeni non dichiarati sopra etichetta in lingua italiana , che non permette il consumo, è necessario procedere con il ritiro del prodotto.",
+      "dataPubblicazione": "31 dicembre 2026",
+      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/delief-gelatina-con-edulcoranti-120g60-gusto-mango",
+      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/PRODOTTO%20NON%20CONFORME_1798722492.pdf",
+      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/delief-gelatina-con-edulcoranti-120g60-gusto-mango-26bb224aa0.png",
+      "criterioMatch": "LOTTO_E_TMC",
+      "stato": "PASS",
+      "metodoEstrazione": "OCR",
+      "note": [
+        "Motivo specifico estratto dal PDF ufficiale"
+      ]
+    },
     {
       "id": "gin-tonic-3-tubi",
       "marca": "Regional",
@@ -372,25 +391,6 @@
       "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g-3",
       "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026486_26492%20Sarde%20venez%20porz%20ALI_1797608879.pdf",
       "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/sarde-alla-veneziana-250g-3-2a1dadf9e4.png",
-      "criterioMatch": "LOTTO_E_TMC",
-      "stato": "PASS",
-      "metodoEstrazione": "TESTO_DIGITALE",
-      "note": [
-        "Motivo specifico estratto dal PDF ufficiale"
-      ]
-    },
-    {
-      "id": "sarde-alla-veneziana-1kg",
-      "marca": "Cucina Nostrana Srl Unipersonale",
-      "prodotto": "Sarde alla Veneziana 1kg",
-      "lotto": "26482 - 26483",
-      "tmc": "29/12- 30/12/26",
-      "produttore": "2340 UE IT",
-      "motivo": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818",
-      "dataPubblicazione": "18 dicembre 2026",
-      "urlMinistero": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-1kg",
-      "pdfMinistero": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026482_26483%20Sarde%20alla%20veneziana%201kg_1797608966.pdf",
-      "immagine": "https://raw.githubusercontent.com/calcagni1950srl-hash/richiami-italia-updater/refs/heads/main/images/sarde-alla-veneziana-1kg-a1f206edfb.png",
       "criterioMatch": "LOTTO_E_TMC",
       "stato": "PASS",
       "metodoEstrazione": "TESTO_DIGITALE",
